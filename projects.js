@@ -157,54 +157,63 @@ const PROJECTS = [
   {
     id: "air-motor",
     title: "Six-Cylinder Air Motor",
-    subtitle: "Machine shop project · Ohio State",
-    tagline: "A six-cylinder air motor I machined by hand on a mill, lathe, and drill press, then ran on compressed air.",
+    subtitle: "Machine shop project · Ohio State ME 2900",
+    tagline: "I took a block of aluminum and a chunk of brass and turned them into one working cylinder of a six-cylinder air motor, all by hand. Then it went into the motor and ran.",
     status: "Running · Complete",
     dates: "Fall 2026",
-    role: "Solo · machining and measurement",
-    tags: ["Manual mill", "Lathe", "Drill press", "Micrometers", "Tapping"],
+    role: "Machined one full cylinder · mill, lathe, drill press",
+    tags: ["Manual mill", "Lathe", "Drill press", "Micrometers", "Tapping", "Engraving"],
     cover: "img/air-motor/assembled.jpg",
     video: "Usi6jknCC6M", // YouTube Short of the motor running
     verticalVideo: true,
     links: [],
     stats: [
-      { value: "6", label: "cylinders" },
+      { value: "1 of 6", label: "cylinders, machined by me" },
       { value: "±0.001 in", label: "tolerance on mating parts" },
-      { value: "3", label: "machines: mill, lathe, drill press" },
+      { value: "3", label: "machines, all manual" },
+      { value: "It runs", label: "on compressed air" },
     ],
     sections: [
       {
-        heading: "Overview",
+        heading: "What I made",
         text: [
-          "I built a six-cylinder air motor by machining every part myself from metal stock, then assembled it and ran it on compressed air.",
+          "The motor has six cylinders, and each one is a single student's job. Mine started as raw aluminum and brass stock and ended as a finished cylinder: the aluminum block with its bore and tapped bolt holes, the brass piston, and the parts that connect it to the crank.",
+          "The idea is simple. Compressed air pushes the piston through the bore, and the piston turns the crank. Six of them working together keep the motor spinning.",
         ],
       },
       {
-        heading: "Making the parts",
+        heading: "The hard part wasn't a single cut",
         text: [
-          "Each part starts as raw aluminum or brass. I square and face the stock on the mill, bore and drill the holes, tap the threaded holes, and turn the round parts on the lathe.",
+          "Facing a surface or drilling a hole isn't that hard on its own. What's hard is keeping the whole process straight. Every part needs its own order of steps across the mill, the lathe, and the drill press, and the order matters: once a hole is drilled or a face is cut, you can't go back and do it first.",
+          "So most of the work was in my head before the machine ever turned on: which surface becomes the reference, what gets cut next, and which machine it goes to after that.",
         ],
       },
       {
-        heading: "Holding tolerance",
+        heading: "Holding a thousandth",
         text: [
-          "The parts have to fit together and move, so the mating features have to be within a thousandth of an inch. I measure with micrometers between passes and adjust each cut, instead of cutting to the line and hoping it fits.",
+          "The piston has to slide in the bore without leaking all the air or binding up, so the mating features had to land within a thousandth of an inch. That meant measuring with micrometers between passes and sneaking up on the final size, instead of cutting to the line and hoping it fit.",
         ],
       },
       {
-        heading: "Status",
+        heading: "Small mistakes",
         text: [
-          "All the parts are done and the motor is assembled. It runs on compressed air; the video above shows it spinning.",
+          "Nothing went badly wrong, but the little things got me. One time I didn't lock the drill bit in the chuck and it dropped straight into the bore. On a manual machine, the setup is half the job: chuck tight, part clamped, right tool, every single time.",
+        ],
+      },
+      {
+        heading: "Result",
+        text: [
+          "I engraved and painted the end face to sign my cylinder, then it went into the motor. On compressed air, it runs. The video shows it spinning.",
         ],
       },
     ],
     gallery: [
-      { src: "img/air-motor/assembled.jpg", caption: "Finished motor: engraved and painted end face, with the crank arm sticking out the side" },
+      { src: "img/air-motor/assembled.jpg", caption: "My finished cylinder, engraved and painted, with the crank arm sticking out the side" },
       { src: "img/air-motor/crank-end.jpg", caption: "End view looking into the bore at the crank" },
       { src: "img/air-motor/block-front.jpg", caption: "Aluminum block: center bore with a tapped four-hole bolt pattern" },
-      { src: "img/air-motor/engraved-block.jpg", caption: "Engraved and painted aluminum block" },
+      { src: "img/air-motor/engraved-block.jpg", caption: "End face engraved and painted, before cleanup" },
       { src: "img/air-motor/plate.jpg", caption: "Aluminum plate with a drilled hole pattern" },
-      { src: "img/air-motor/brass-part.jpg", caption: "Brass part with a milled slot" },
+      { src: "img/air-motor/brass-part.jpg", caption: "Brass piston with a milled slot" },
       { src: "img/air-motor/link.jpg", caption: "Aluminum link with a hole at each end" },
     ],
   },
