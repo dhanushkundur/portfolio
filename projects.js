@@ -158,13 +158,14 @@ const PROJECTS = [
     id: "air-motor",
     title: "Six-Cylinder Air Motor",
     subtitle: "Machine shop project · Ohio State",
-    tagline: "Machining the parts for a six-cylinder air motor by hand on a mill, lathe, and drill press.",
-    status: "Machining · In progress",
+    tagline: "A six-cylinder air motor I machined by hand on a mill, lathe, and drill press, then ran on compressed air.",
+    status: "Running · Complete",
     dates: "Fall 2026",
     role: "Solo · machining and measurement",
     tags: ["Manual mill", "Lathe", "Drill press", "Micrometers", "Tapping"],
-    cover: "img/air-motor/block-front.jpg",
-    video: "", // add the run test video here in December
+    cover: "img/air-motor/assembled.jpg",
+    video: "Usi6jknCC6M", // YouTube Short of the motor running
+    verticalVideo: true,
     links: [],
     stats: [
       { value: "6", label: "cylinders" },
@@ -175,7 +176,7 @@ const PROJECTS = [
       {
         heading: "Overview",
         text: [
-          "I'm building a six-cylinder air motor by machining every part myself from metal stock. Once all the parts are done, the motor gets assembled and run on compressed air at the end of the term.",
+          "I built a six-cylinder air motor by machining every part myself from metal stock, then assembled it and ran it on compressed air.",
         ],
       },
       {
@@ -193,11 +194,13 @@ const PROJECTS = [
       {
         heading: "Status",
         text: [
-          "Parts are being machined now. The motor gets assembled and run-tested in December, and I'll add the video here when it runs.",
+          "All the parts are done and the motor is assembled. It runs on compressed air; the video above shows it spinning.",
         ],
       },
     ],
     gallery: [
+      { src: "img/air-motor/assembled.jpg", caption: "Finished motor: engraved and painted end face, with the crank arm sticking out the side" },
+      { src: "img/air-motor/crank-end.jpg", caption: "End view looking into the bore at the crank" },
       { src: "img/air-motor/block-front.jpg", caption: "Aluminum block: center bore with a tapped four-hole bolt pattern" },
       { src: "img/air-motor/engraved-block.jpg", caption: "Engraved and painted aluminum block" },
       { src: "img/air-motor/plate.jpg", caption: "Aluminum plate with a drilled hole pattern" },
